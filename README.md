@@ -4,11 +4,8 @@
 
 <br />
 
-**`~/about`** · Informatics student focused on **software engineering**, **web**, and **data**.
+Building **fast**, **simple**, and **intentional** things in web & data engineering.
 
-▸ **Building** — interactive web apps & clean developer tools  
-▸ **Exploring** — `AI engineering` · `systems` · `data pipelines`  
-▸ **Offline** — building things that feel fast, simple, and intentional.
 
 <br />
 
