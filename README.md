@@ -1,5 +1,5 @@
 <picture>
-  <img src="./ghost-cat.webp" alt="Ejunn — Ghost in the Grid" width="100%" />
+  <img src="./ghost-cat.webp" alt="MuhammadHusniy — Ghost in the Grid" width="100%" />
 </picture>
 
 <br />
