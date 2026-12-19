@@ -9,7 +9,7 @@ Exploring full-stack web and data engineering — building things that feel fast
 <br />
 
 <picture>
-  <img src="./bento-orbit.webp" alt="Core Stack & Orbital Live Terminal" width="100%" />
+  <img src="./bento-glide.webp" alt="Core Stack & Orbital Live Terminal" width="100%" />
 </picture>
 
 <br />
