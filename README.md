@@ -4,7 +4,11 @@
 
 <br />
 
-Exploring full-stack web and data engineering — building things that feel fast, simple, and intentional.
+**`~/about`** · Informatics student focused on **software engineering**, **web**, and **data**.
+
+▸ **Building** — interactive web apps & clean developer tools  
+▸ **Exploring** — `AI engineering` · `systems` · `data pipelines`  
+▸ **Offline** — building things that feel fast, simple, and intentional.
 
 <br />
 
