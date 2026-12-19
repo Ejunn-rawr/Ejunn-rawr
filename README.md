@@ -4,7 +4,7 @@
 
 <br />
 
-Building **fast**, **simple**, and **intentional** things in web & data engineering.
+*Turning random ideas into code.*
 
 
 <br />
